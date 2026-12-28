@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.16.14] - 2026-12-28
+
+### Security
+
+- Puma bumped from 8.2.0 to 8.2.1, which stops a client sending very small chunked request bodies from stalling other requests ([GHSA-g9rf-rjhq-wqqj](https://github.com/puma/puma/security/advisories/GHSA-g9rf-rjhq-wqqj), high).
+
 ## [1.16.13] - 2026-12-28
 
 ### Security
