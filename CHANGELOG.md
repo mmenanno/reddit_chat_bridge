@@ -6,6 +6,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.16.13] - 2026-12-28
+
+### Security
+
+- Ruby bumped from 4.0.7 to 4.0.10 (`.ruby-version`, Dockerfile default), which fixes seven memory-safety flaws in Regexp and String case conversion, including CVE-2026-132825. See the [Ruby security advisory](https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/).
+
+### Changed
+
+- Includes the Dependabot gem and DaisyUI updates merged since 1.16.12.
+
 ## [1.16.9] - 2026-11-02
 
 ### Fixed
