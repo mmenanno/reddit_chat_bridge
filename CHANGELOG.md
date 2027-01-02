@@ -6,6 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.16.15] - 2027-01-02
+
+### Changed
+
+- SQLite gem bumped from 2.10.2 to 2.12.0, which moves the bundled SQLite from 3.54.1 to 3.55.0. Zeitwerk bumped from 2.8.3 to 2.8.4.
+- Test-only: WebMock 5.1.0 to 6.0.0 and Mocha 3.1.0 to 4.0.0.
+
 ## [1.16.14] - 2026-12-28
 
 ### Security
